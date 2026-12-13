@@ -1731,7 +1731,7 @@ LRESULT WindowWin::wndProc(UINT msg, WPARAM wparam, LPARAM lparam)
       // We only create one KeyDown event for modifiers. Bit 30
       // indicates the previous state of the key, if the modifier was
       // already pressed don't generate the event.
-      if ((ourScancode >= kKeyFirstModifierScancode) && (lparam & (1 << 30)))
+      if ((ourScancode >= kKeyFirstModifierScancode) && (ourScancode <= kKeyLastModifierScancode) && (lparam & (1 << 30)))
         return 0;
 
       Event ev;

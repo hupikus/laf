@@ -163,6 +163,8 @@ enum KeyScancode {
   kKeyNumLock = 125,
   kKeyCapsLock = 126,
 
+  kKeyLastModifierScancode = 126,
+  
   kKeyF13 = 127,
   kKeyF14 = 128,
   kKeyF15 = 129,
