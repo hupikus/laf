@@ -148,19 +148,19 @@ KeyScancode win32vk_to_scancode(int vk)
     kKeyF10, // 0x79 - VK_F10
     kKeyF11, // 0x7A - VK_F11
     kKeyF12, // 0x7B - VK_F12
-    kKeyNil, // 0x7C - VK_F13
-    kKeyNil, // 0x7D - VK_F14
-    kKeyNil, // 0x7E - VK_F15
-    kKeyNil, // 0x7F - VK_F16
+    kKeyF13, // 0x7C - VK_F13
+    kKeyF14, // 0x7D - VK_F14
+    kKeyF15, // 0x7E - VK_F15
+    kKeyF16, // 0x7F - VK_F16
     // 0x80
-    kKeyNil, // 0x80 - VK_F17
-    kKeyNil, // 0x81 - VK_F18
-    kKeyNil, // 0x82 - VK_F19
-    kKeyNil, // 0x83 - VK_F20
-    kKeyNil, // 0x84 - VK_F21
-    kKeyNil, // 0x85 - VK_F22
-    kKeyNil, // 0x86 - VK_F23
-    kKeyNil, // 0x87 - VK_F24
+    kKeyF17, // 0x80 - VK_F17
+    kKeyF18, // 0x81 - VK_F18
+    kKeyF19, // 0x82 - VK_F19
+    kKeyF20, // 0x83 - VK_F20
+    kKeyF21, // 0x84 - VK_F21
+    kKeyF22, // 0x85 - VK_F22
+    kKeyF23, // 0x86 - VK_F23
+    kKeyF24, // 0x87 - VK_F24
     kKeyNil, // 0x88 - Unassigned
     kKeyNil, // 0x89 - Unassigned
     kKeyNil, // 0x8A - Unassigned

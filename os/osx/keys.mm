@@ -232,7 +232,7 @@ static KeyScancode from_keycode_to_scancode(UInt16 keyCode)
     kKeyRControl,   // 0x3E - kVK_RightControl
     kKeyNil,        // 0x3F - kVK_Function
                     // 0x40
-    kKeyNil,        // 0x40 - kVK_F17
+    kKeyF17,        // 0x40 - kVK_F17
     kKeyNil,        // 0x41 - kVK_ANSI_KeypadDecimal
     kKeyNil,        // 0x42 - ?
     kKeyAsterisk,   // 0x43 - kVK_ANSI_KeypadMultiply
@@ -247,9 +247,9 @@ static KeyScancode from_keycode_to_scancode(UInt16 keyCode)
     kKeyEnterPad,   // 0x4C - kVK_ANSI_KeypadEnter
     kKeyNil,        // 0x4D - ?
     kKeyMinusPad,   // 0x4E - kVK_ANSI_KeypadMinus
-    kKeyNil,        // 0x4F - kVK_F18
+    kKeyF18,        // 0x4F - kVK_F18
                     // 0x50
-    kKeyNil,        // 0x50 - kVK_F19
+    kKeyF19,        // 0x50 - kVK_F19
     kKeyEqualsPad,  // 0x51 - kVK_ANSI_KeypadEquals
     kKey0Pad,       // 0x52 - kVK_ANSI_Keypad0
     kKey1Pad,       // 0x53 - kVK_ANSI_Keypad1
@@ -259,7 +259,7 @@ static KeyScancode from_keycode_to_scancode(UInt16 keyCode)
     kKey5Pad,       // 0x57 - kVK_ANSI_Keypad5
     kKey6Pad,       // 0x58 - kVK_ANSI_Keypad6
     kKey7Pad,       // 0x59 - kVK_ANSI_Keypad7
-    kKeyNil,        // 0x5A - kVK_F20
+    kKeyF20,        // 0x5A - kVK_F20
     kKey8Pad,       // 0x5B - kVK_ANSI_Keypad8
     kKey9Pad,       // 0x5C - kVK_ANSI_Keypad9
     kKeyYen,        // 0x5D - kVK_JIS_Yen
@@ -275,16 +275,16 @@ static KeyScancode from_keycode_to_scancode(UInt16 keyCode)
     kKeyNil,        // 0x66 - kVK_JIS_Eisu
     kKeyF11,        // 0x67 - kVK_F11
     kKeyKana,       // 0x68 - kVK_JIS_Kana
-    kKeyNil,        // 0x69 - kVK_F13
-    kKeyNil,        // 0x6A - kVK_F16
-    kKeyNil,        // 0x6B - kVK_F14
+    kKeyF13,        // 0x69 - kVK_F13
+    kKeyF16,        // 0x6A - kVK_F16
+    kKeyF14,        // 0x6B - kVK_F14
     kKeyNil,        // 0x6C - ?
     kKeyF10,        // 0x6D - kVK_F10
     kKeyNil,        // 0x6E - ?
     kKeyF12,        // 0x6F - kVK_F12
                     // 0x70
     kKeyNil,        // 0x70 - ?
-    kKeyNil,        // 0x71 - kVK_F15
+    kKeyF15,        // 0x71 - kVK_F15
     kKeyNil,        // 0x72 - kVK_Help
     kKeyHome,       // 0x73 - kVK_Home
     kKeyPageUp,     // 0x74 - kVK_PageUp
