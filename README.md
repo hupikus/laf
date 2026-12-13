@@ -1,3 +1,6 @@
+# Fork Purpose
+Adds support for keys F13-F24 (F13-F20 on mac)
+
 # LAF: The Lost Application Framework
 
 [![build](https://github.com/aseprite/laf/workflows/build/badge.svg)](https://github.com/aseprite/laf/actions?query=workflow%3Abuild)
