@@ -137,16 +137,15 @@ enum KeyScancode {
   kKeyEqualsPad = 103, // macOS
   kKeyBackquote = 104, // macOS
   kKeySemicolon = 105, // macOS
-
-  kKeyF13 = 106,
-  kKeyF14 = 107,
-  kKeyF15 = 108,
-  kKeyF16 = 109,
-  kKeyF17 = 110,
-  kKeyF18 = 111,
-  kKeyF19 = 112,
-  kKeyF20 = 113,
-  // F21-F24 are not present in macOS
+  
+  kKeyUnknown1 = 106,
+  kKeyUnknown2 = 107,
+  kKeyUnknown3 = 108,
+  kKeyUnknown4 = 109,
+  kKeyUnknown5 = 110,
+  kKeyUnknown6 = 111,
+  kKeyUnknown7 = 112,
+  kKeyUnknown8 = 113,
 
   kKeyFirstModifierScancode = 114,
 
@@ -164,6 +163,14 @@ enum KeyScancode {
   kKeyNumLock = 125,
   kKeyCapsLock = 126,
 
+  kKeyF13 = 127,
+  kKeyF14 = 128,
+  kKeyF15 = 129,
+  kKeyF16 = 130,
+  kKeyF17 = 131,
+  kKeyF18 = 132,
+  kKeyF19 = 133,
+  kKeyF20 = 134,
   kKeyF21 = 135,
   kKeyF22 = 136,
   kKeyF23 = 137,

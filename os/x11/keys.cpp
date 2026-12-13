@@ -242,6 +242,20 @@ KeySym x11_keysym_to_scancode(const KeyScancode scancode)
     case kKeyF10:        return XK_F10;
     case kKeyF11:        return XK_F11;
     case kKeyF12:        return XK_F12;
+
+    case kKeyF13:        return XK_F13;
+    case kKeyF14:        return XK_F14;
+    case kKeyF15:        return XK_F15;
+    case kKeyF16:        return XK_F16;
+    case kKeyF17:        return XK_F17;
+    case kKeyF18:        return XK_F18;
+    case kKeyF19:        return XK_F19;
+    case kKeyF20:        return XK_F20;
+    case kKeyF21:        return XK_F21;
+    case kKeyF22:        return XK_F22;
+    case kKeyF23:        return XK_F23;
+    case kKeyF24:        return XK_F24;
+
     case kKeyLShift:     return XK_Shift_L;
     case kKeyRShift:     return XK_Shift_R;
     case kKeyLControl:   return XK_Control_L;
